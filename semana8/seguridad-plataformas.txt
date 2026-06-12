@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios.
+2. Proteger credenciales con cifrado.
+3. Usar conexiones HTTPS seguras.
+4. Registrar y auditar accesos.
+5. Limitar el acceso a información sensible por roles.

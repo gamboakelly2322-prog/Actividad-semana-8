@@ -1,0 +1,4 @@
+uname -a: Muestra información del kernel, versión del SO y arquitectura.
+whoami: Muestra el nombre del usuario actual.
+
+Utilidad: Al administrar un servidor permite conocer el entorno exacto para aplicar parches, diagnosticar problemas de compatibilidad, gestionar permisos y asegurar que el sistema está actualizado.
